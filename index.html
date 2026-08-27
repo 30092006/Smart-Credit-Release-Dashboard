@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CreditFlow | Smart Credit Release</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">C</div>
+
+            <div>
+                <h2>CreditFlow</h2>
+                <span>Enterprise Suite</span>
+            </div>
+
+        </div>
+
+
+        <div class="menu-title">
+            MAIN MENU
+        </div>
+
+
+        <nav>
+
+            <a href="#" class="nav-item active">
+
+                <span class="icon">▦</span>
+
+                Dashboard
+
+            </a>
+
+
+            <a href="#ordersSection" class="nav-item">
+
+                <span class="icon">▤</span>
+
+                Sales Orders
+
+            </a>
+
+
+            <a href="#" class="nav-item">
+
+                <span class="icon">◔</span>
+
+                Analytics
+
+            </a>
+
+
+            <a href="#" class="nav-item">
+
+                <span class="icon">⚙</span>
+
+                Settings
+
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="user-card">
+
+                <div class="avatar">
+                    AM
+                </div>
+
+                <div>
+
+                    <strong>Credit Manager</strong>
+
+                    <span>Administrator</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+
+        <!-- TOP BAR -->
+
+        <header class="topbar">
+
+            <div class="page-location">
+
+                <span>Credit Management</span>
+
+                <h3>Dashboard Overview</h3>
+
+            </div>
+
+
+            <div class="topbar-actions">
+
+                <div class="notification">
+
+                    🔔
+
+                    <span>3</span>
+
+                </div>
+
+
+                <div class="profile">
+
+                    <div class="profile-avatar">
+                        AM
+                    </div>
+
+                    <div class="profile-info">
+
+                        <strong>Admin Manager</strong>
+
+                        <small>Credit Department</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- PAGE CONTENT -->
+
+        <section class="content">
+
+
+            <!-- WELCOME SECTION -->
+
+            <div class="welcome-section">
+
+                <div>
+
+                    <p class="small-title">
+                        SALES & CREDIT MANAGEMENT
+                    </p>
+
+                    <h1>
+                        Smart Credit Release Dashboard
+                    </h1>
+
+                    <p class="subtitle">
+
+                        Monitor credit-blocked sales orders,
+                        assess customer exposure and make
+                        faster release decisions.
+
+                    </p>
+
+                </div>
+
+
+                <div class="live-status">
+
+                    <span class="live-dot"></span>
+
+                    System Operational
+
+                </div>
+
+            </div>
+
+
+
+            <!-- KPI CARDS -->
+
+            <section class="stats-grid">
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div>
+
+                            <p>Total Orders</p>
+
+                            <h2 id="totalOrders">0</h2>
+
+                        </div>
+
+
+                        <div class="stat-icon blue">
+                            📦
+                        </div>
+
+                    </div>
+
+
+                    <span class="stat-text">
+
+                        All sales orders
+
+                    </span>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div>
+
+                            <p>High Risk</p>
+
+                            <h2 id="highRisk">0</h2>
+
+                        </div>
+
+
+                        <div class="stat-icon red">
+                            ⚠
+                        </div>
+
+                    </div>
+
+
+                    <span class="stat-text danger-text">
+
+                        Requires attention
+
+                    </span>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div>
+
+                            <p>Released</p>
+
+                            <h2 id="releasedOrders">0</h2>
+
+                        </div>
+
+
+                        <div class="stat-icon green">
+                            ✓
+                        </div>
+
+                    </div>
+
+
+                    <span class="stat-text success-text">
+
+                        Successfully released
+
+                    </span>
+
+                </div>
+
+
+
+                <div class="stat-card">
+
+                    <div class="stat-top">
+
+                        <div>
+
+                            <p>Pending Review</p>
+
+                            <h2 id="pendingOrders">0</h2>
+
+                        </div>
+
+
+                        <div class="stat-icon orange">
+                            ⏳
+                        </div>
+
+                    </div>
+
+
+                    <span class="stat-text">
+
+                        Awaiting decision
+
+                    </span>
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- BUSINESS INSIGHT -->
+
+            <section class="insight-card">
+
+                <div class="insight-icon">
+
+                    ✦
+
+                </div>
+
+
+                <div class="insight-content">
+
+                    <span>SMART INSIGHT</span>
+
+                    <h3 id="insightText">
+
+                        Loading business insight...
+
+                    </h3>
+
+                </div>
+
+
+                <div class="insight-badge">
+
+                    AI Assisted
+
+                </div>
+
+            </section>
+
+
+
+            <!-- ORDERS SECTION -->
+
+            <section
+                class="orders-card"
+                id="ordersSection"
+            >
+
+
+                <div class="orders-header">
+
+
+                    <div>
+
+                        <p class="small-title">
+
+                            DECISION QUEUE
+
+                        </p>
+
+
+                        <h2>
+
+                            Sales Order Review
+
+                        </h2>
+
+
+                        <p>
+
+                            Review credit exposure and
+                            take action on blocked orders.
+
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="table-actions">
+
+
+                        <div class="search-box">
+
+                            <span>⌕</span>
+
+                            <input
+                                type="text"
+                                id="searchInput"
+                                placeholder="Search orders..."
+                            >
+
+                        </div>
+
+
+                        <select id="riskFilter">
+
+                            <option value="All">
+
+                                All Risk
+
+                            </option>
+
+                            <option value="High">
+
+                                High Risk
+
+                            </option>
+
+                            <option value="Low">
+
+                                Low Risk
+
+                            </option>
+
+                        </select>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- TABLE -->
+
+                <div class="table-wrapper">
+
+                    <table>
+
+
+                        <thead>
+
+                            <tr>
+
+                                <th>SALES ORDER</th>
+
+                                <th>CUSTOMER</th>
+
+                                <th>ORDER VALUE</th>
+
+                                <th>OUTSTANDING</th>
+
+                                <th>RISK</th>
+
+                                <th>STATUS</th>
+
+                                <th>ACTION</th>
+
+                            </tr>
+
+                        </thead>
+
+
+
+                        <tbody
+                            id="ordersTable"
+                        >
+
+                        </tbody>
+
+
+                    </table>
+
+                </div>
+
+
+
+            </section>
+
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- MODAL -->
+
+    <div
+        id="modal"
+        class="modal"
+    >
+
+
+        <div class="modal-content">
+
+
+            <div class="modal-header">
+
+
+                <div>
+
+                    <p class="small-title">
+
+                        SALES ORDER
+
+                    </p>
+
+
+                    <h2>
+
+                        Credit Review
+
+                    </h2>
+
+                </div>
+
+
+                <button
+                    class="close-btn"
+                    onclick="closeModal()"
+                >
+
+                    ×
+
+                </button>
+
+
+            </div>
+
+
+
+            <div
+                id="orderDetails"
+            >
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+
+<!-- Toast Notification -->
+
+<div id="toast" class="toast">
+    <div class="toast-icon" id="toastIcon">✓</div>
+
+    <div>
+        <strong id="toastTitle">Success</strong>
+        <p id="toastMessage"></p>
+    </div>
+</div>
+</body>
+
+</html>
